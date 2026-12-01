@@ -29,7 +29,7 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/met_drv_v3/met_api:headers",
+        "//vendor/motorola/modules-mediatek/met_drv_v3/met_api:headers",
     ],
     outs = [
         "met.ko",

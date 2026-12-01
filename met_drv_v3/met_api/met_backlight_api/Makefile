@@ -5,7 +5,7 @@ else
 ROOT=$(O)
 endif
 
-EXTRA_SYMBOLS += $(abspath $(ROOT)/../vendor/mediatek/kernel_modules/met_drv_v3/Module.symvers)
+EXTRA_SYMBOLS += $(abspath $(ROOT)/../vendor/motorola/modules-mediatek/met_drv_v3/Module.symvers)
 
 all: PRIVATE_SYMBOLS := $(extra_symbols)
 all:
